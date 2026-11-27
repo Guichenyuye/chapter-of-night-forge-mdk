@@ -1,0 +1,11 @@
+# 幽影之镰 2.0 —— 材质库（OBJ 配套文件）
+# Blockbench 原始导出写的是 "map_Kd Shadow Scythe2.0.png"，
+# 但 Minecraft/Forge 不认文件名，只认「资源路径」，所以这里必须改成
+# 命名空间:路径 的形式，游戏才会去 assets/chapter_of_night/textures/item/shadow_scythe_atlas.png 取图。
+# 不改这一行的后果：模型整体不可见（Forge 会跳过没有有效材质的面）。
+
+newmtl m_05ea10ec-b305-291f-cb73-6229d6af5ea4
+map_Kd chapter_of_night:item/weapons/shadow_scythe_atlas
+
+# 下面这条是 Blockbench 习惯性生成的空材质，OBJ 里没有引用它，保留无影响
+newmtl none

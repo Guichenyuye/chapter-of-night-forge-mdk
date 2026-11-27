@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PIP",
+    "PNP",
+    "PIP"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:pink_petals"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    }
+  },
+  "result": {
+    "item": "chapter_of_night:sakura_ingot",
+    "count": 1
+  }
+}

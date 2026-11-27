@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "BCB",
+    "BDB"
+  ],
+  "key": {
+    "A": {
+      "type": "forge:partial_nbt",
+      "item": "minecraft:tipped_arrow",
+      "nbt": { "Potion": "minecraft:harming" }
+    },
+    "B": {
+      "item": "chapter_of_night:blood_ingot"
+    },
+    "C": {
+      "type": "forge:partial_nbt",
+      "item": "minecraft:potion",
+      "nbt": { "Potion": "minecraft:strong_healing" }
+    },
+    "D": {
+      "type": "forge:partial_nbt",
+      "item": "minecraft:tipped_arrow",
+      "nbt": { "Potion": "minecraft:healing" }
+    }
+  },
+  "result": {
+    "item": "chapter_of_night:with_night_badge",
+    "count": 1
+  }
+}

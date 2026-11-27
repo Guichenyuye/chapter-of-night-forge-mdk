@@ -1,0 +1,44 @@
+{
+  "loader": "forge:obj",
+  "model": "chapter_of_night:models/item/weapons/shattered_blade.obj",
+  "flip_v": true,
+  "textures": {
+    "texture": "chapter_of_night:item/weapons/shattered_blade_atlas"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [0, 180, 0],
+      "translation": [-5, -4.5, -1.25],
+      "scale": [0.5, 0.5, 0.5]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [0, -180, 0],
+      "translation": [-5, -4.5, -1.25],
+      "scale": [0.5, 0.5, 0.5]
+    },
+    "firstperson_righthand": {
+      "rotation": [0, 0, 9],
+      "translation": [9, -6, -0.75],
+      "scale": [0.5, 0.5, 0.5]
+    },
+    "firstperson_lefthand": {
+      "rotation": [0, 0, -9],
+      "translation": [9, -6, -0.75],
+      "scale": [0.5, 0.5, 0.5]
+    },
+    "ground": {
+      "translation": [0, 0, 0],
+      "scale": [0.3, 0.3, 0.3]
+    },
+    "fixed": {
+      "rotation": [90, -45, 90],
+      "translation": [4.08, -8.04, 2.8],
+      "scale": [0.35, 0.35, 0.35]
+    },
+    "gui": {
+      "rotation": [90, 45, -90],
+      "translation": [-7, -7.25, 0],
+      "scale": [0.3, 0.3, 0.3]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "OOO",
+    "OJO"
+  ],
+  "key": {
+    "O": {
+      "item": "minecraft:obsidian"
+    },
+    "J": {
+      "item": "chapter_of_night:jade_ingot"
+    }
+  },
+  "result": {
+    "item": "chapter_of_night:dream_cap",
+    "count": 1
+  }
+}

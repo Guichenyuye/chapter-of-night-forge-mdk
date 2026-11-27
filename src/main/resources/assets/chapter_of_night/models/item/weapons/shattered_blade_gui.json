@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "chapter_of_night:item/weapons/shattered_blade"
+  }
+}

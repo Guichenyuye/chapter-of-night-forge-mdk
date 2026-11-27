@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "C C",
+    "CJC"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:chain"
+    },
+    "J": {
+      "item": "chapter_of_night:jade_ingot"
+    }
+  },
+  "result": {
+    "item": "chapter_of_night:green_demon_necklace",
+    "count": 1
+  }
+}

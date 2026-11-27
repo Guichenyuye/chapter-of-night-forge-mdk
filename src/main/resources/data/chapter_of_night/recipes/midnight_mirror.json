@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "JJJ",
+    "JGJ",
+    "JJJ"
+  ],
+  "key": {
+    "J": {
+      "item": "chapter_of_night:jade_ingot"
+    },
+    "G": {
+      "item": "minecraft:glass"
+    }
+  },
+  "result": {
+    "item": "chapter_of_night:midnight_mirror",
+    "count": 1
+  }
+}

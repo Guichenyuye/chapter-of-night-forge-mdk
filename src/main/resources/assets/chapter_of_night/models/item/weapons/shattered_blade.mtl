@@ -1,0 +1,9 @@
+# 裂空刃（Blade of the Shattered Realm）UV 材质
+# map_Kd 必须带完整命名空间（见 夜之章规则文档.md 技术规范 1）
+newmtl m_dbd48ff7-a836-93ce-e0c4-fc1f214454c3
+Ka 1.0 1.0 1.0
+Kd 1.0 1.0 1.0
+Ks 0.0 0.0 0.0
+d 1.0
+illum 2
+map_Kd chapter_of_night:item/weapons/shattered_blade_atlas

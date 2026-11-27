@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    " B ",
+    " C "
+  ],
+  "key": {
+    "A": {
+      "item": "chapter_of_night:shadow_ingot"
+    },
+    "B": {
+      "item": "chapter_of_night:blood_ingot"
+    },
+    "C": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "chapter_of_night:shattered_blade",
+    "count": 1
+  }
+}
