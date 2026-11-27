@@ -23,3 +23,9 @@ run
 
 # Files from Forge MDK
 forge*changelog.txt
+
+#不上传日志
+*.log
+build_err.txt
+#工作记忆（不上传）
+.workbuddy/
